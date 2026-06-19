@@ -1,0 +1,108 @@
+Subject: Pharma AI Prototypes for Dr. Reddy’s Labs
+
+Dear Dr. Reddy’s Team,
+
+I hope you are doing well.
+
+I am very interested in the intersection of artificial intelligence and pharmaceuticals, especially where AI can support faster decision-making, patient safety, clinical operations, medical information access, and early R&D exploration.
+
+As a small initiative, I have built a few working AI prototype demos tailored for pharma use cases:
+
+1. **Molecule Discovery Navigator**  
+   Supports early target and molecule strategy exploration.  
+   Demo link: `[Molecule Discovery Navigator demo link]`
+
+2. **Clinical Trial Match Navigator**  
+   Matches patient profiles against trial eligibility criteria.  
+   Demo link: `[Clinical Trial Match Navigator demo link]`
+
+3. **Safety Signal Monitor**  
+   Screens patient complaints or call notes for possible adverse event signals.  
+   Demo link: `[Safety Signal Monitor demo link]`
+
+4. **Medical Information Assistant**  
+   Helps answer medicine-related queries using structured safety-focused responses.  
+   Demo link: `[Medical Information Assistant demo link]`
+
+These are simple prototypes, but they show how AI could assist teams across discovery strategy, clinical trials, pharmacovigilance, and medical affairs.
+
+I would be grateful for an opportunity to briefly present these demos to the relevant digital, innovation, medical, clinical, or R&D team at Dr. Reddy’s. I am eager to learn, improve these ideas, and explore how such tools could be made more useful in a real pharma environment.
+
+Thank you for your time and consideration.
+
+Regards,  
+Jayanth  
+[Your phone number]  
+[Your LinkedIn / portfolio link, if any]
+
+Use **Streamlit Community Cloud**. It’s the easiest for your current setup.
+
+## 1. Push Code To GitHub
+
+From project folder:
+
+```powershell
+git init
+git add .
+git commit -m "Add Dr Reddy pharma AI demos"
+git branch -M main
+git remote add origin YOUR_GITHUB_REPO_URL
+git push -u origin main
+```
+
+Do **not** push `.env`. Your `.gitignore` already has `.env`.
+
+## 2. Go To Streamlit Cloud
+
+Open:
+
+https://share.streamlit.io/
+
+Sign in with GitHub.
+
+Click **New app**.
+
+## 3. Deploy First App
+
+Select:
+- Repository: your repo
+- Branch: `main`
+- Main file path:
+
+```text
+drug_discovery_copilot/app.py
+```
+
+Click **Advanced settings** and add secret:
+
+```toml
+DEEPSEEK_API_KEY = "your_api_key_here"
+```
+
+Click **Deploy**.
+
+You’ll get one demo link.
+
+## 4. Deploy Other 3 Apps
+
+Create 3 more apps from the same repo, changing only the main file path:
+
+```text
+clinical_trial_matcher/app.py
+```
+
+```text
+adverse_event_ai/app.py
+```
+
+```text
+drug_info_ai/app.py
+```
+
+Use the same secret each time:
+
+```toml
+DEEPSEEK_API_KEY = "your_api_key_here"
+```
+
+End result: **one GitHub repo, four public demo links**.
